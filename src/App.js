@@ -1,15 +1,93 @@
-/*import React from 'react';
-import LoginForm from './LoginForm';
+import React from "react";
+import ServerStatusApp from "./ServerStatusApp";
+
+function App() {
+  return <ServerStatusApp />;
+}
+
+export default App;
+
+
+
+
+/*import React from "react";
+import ProductApp from "./ProductApp";
 
 function App() {
   return (
-      <div className="App">
-        <LoginForm />
-      </div>
+    <div>
+      <ProductApp />
+    </div>
   );
 }
 
 export default App;*/
+
+
+
+
+
+/*import React from "react";
+import GreetForm from "./GreetForm";
+
+function App() {
+  return (
+    <div>
+      <GreetForm />
+    </div>
+  );
+}
+
+export default App;*/
+
+
+
+
+/*import React from "react";
+import Calculator from "./Calculator";
+
+function App() {
+  return (
+    <div>
+      <Calculator />
+    </div>
+  );
+}
+
+export default App;*/
+
+
+
+
+/*import React from "react";
+import RegisterForm from "./RegisterForm";
+
+function App() {
+  return (
+    <div>
+      <RegisterForm />
+    </div>
+  );
+}
+
+export default App;*/
+
+
+
+
+/*import React from 'react';
+import PasswordForm from './PasswordForm';
+function App() {
+ return (
+ <div className="App">
+ <PasswordForm />
+ </div>
+ );
+}
+export default App;*/
+
+
+
 
 
 /* import React from 'react';
@@ -29,7 +107,11 @@ function App() {
 
 export default App; */
 
-import React, { useState } from 'react';
+
+
+
+
+/*import React, { useState } from 'react';
 import Modal from './Modal';
 
 const App = () => {
@@ -47,4 +129,4 @@ const App = () => {
   );
 };
 
-export default App;
+export default App;*/

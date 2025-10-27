@@ -1,4 +1,4 @@
-import { createStore } from 'redux';
+/*import { createStore } from 'redux';
 
 // Initial state
 const initialState = {
@@ -41,4 +41,4 @@ const studentReducer = (state = initialState, action) => {
 };
 
 // Store
-export const store = createStore(studentReducer);
+export const store = createStore(studentReducer);*/

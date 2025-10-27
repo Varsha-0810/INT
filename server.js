@@ -1,7 +1,10 @@
-/* const express = require('express');
+/*const express = require('express');
 const app = express();
 
 app.use(express.json());
+
+const cors = require('cors');
+app.use(cors());
 
 const users = [];
 
@@ -21,11 +24,17 @@ app.get('/users', (req, res) => {
 const PORT = 5000;
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
-}); */
+}); */ 
+
+
+
 
 /*const express = require('express');
 const app = express();
 const PORT = 5000;
+
+const cors = require('cors');
+app.use(cors());
 
 app.get('/api/calc/:operation', (req, res) => {
     const { operation } = req.params;
@@ -88,9 +97,15 @@ app.listen(PORT, () => {
     console.log(`Calculator API running on http://localhost:${PORT}`);
 });*/
 
+
+
+
 /*const express = require('express');
 const app = express();
 const PORT = 5000;
+
+const cors = require('cors');
+app.use(cors());
 
 // Greet route
 app.get('/greet/:name', (req, res) => {
@@ -111,12 +126,19 @@ app.listen(PORT, () => {
     console.log(`Server running on http://localhost:${PORT}`);
 });*/
 
+
+
+
+
 /*const express = require('express');
 const app = express();
 const PORT = 5000;
 
 // Middleware to parse JSON bodies
 app.use(express.json());
+
+const cors = require('cors');
+app.use(cors());
 
 // In-memory product catalogue
 let products = [
@@ -161,9 +183,17 @@ app.listen(PORT, () => {
     console.log(`Server running on http://localhost:${PORT}`);
 });*/
 
+
+
+
+
+
 const express = require('express');
 const app = express();
 const PORT = 5000;
+
+const cors = require('cors');
+app.use(cors());
 
 // Middleware to log incoming requests
 app.use((req, res, next) => {

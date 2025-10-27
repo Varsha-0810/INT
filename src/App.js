@@ -1,11 +1,11 @@
-import React from "react";
+/*import React from "react";
 import ServerStatusApp from "./ServerStatusApp";
 
 function App() {
   return <ServerStatusApp />;
 }
 
-export default App;
+export default App;*/
 
 
 
@@ -59,7 +59,7 @@ export default App;*/
 
 
 
-/*import React from "react";
+import React from "react";
 import RegisterForm from "./RegisterForm";
 
 function App() {
@@ -70,7 +70,7 @@ function App() {
   );
 }
 
-export default App;*/
+export default App;
 
 
 

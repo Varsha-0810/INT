@@ -1,4 +1,4 @@
-/*const express = require('express');
+const express = require('express');
 const app = express();
 
 app.use(express.json());
@@ -24,7 +24,8 @@ app.get('/users', (req, res) => {
 const PORT = 5000;
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
-}); */ 
+}); 
+
 
 
 
@@ -187,8 +188,7 @@ app.listen(PORT, () => {
 
 
 
-
-const express = require('express');
+/*const express = require('express');
 const app = express();
 const PORT = 5000;
 
@@ -223,5 +223,5 @@ app.use((req, res) => {
 // Start server
 app.listen(PORT, () => {
     console.log(`Server running on http://localhost:${PORT}`);
-});
+});*/
 
